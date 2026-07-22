@@ -1,0 +1,105 @@
+/* App.css
+   This file contains simple, global styles for the entire app.
+   No frameworks (Tailwind/Material UI) are used, just plain CSS. */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #f4f6f8;
+}
+
+/* Full-height container used to center content vertically and horizontally */
+.page-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  text-align: center;
+}
+
+/* Home page heading */
+.page-container h1 {
+  margin-bottom: 30px;
+  color: #2c3e50;
+}
+
+/* Container that holds the two Home page buttons side by side */
+.button-group {
+  display: flex;
+  gap: 20px;
+}
+
+/* Basic button styling */
+.btn {
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  background-color: #2c3e50;
+  color: #fff;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #1a252f;
+}
+
+/* The login form box, centered on the page */
+.login-box {
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  width: 320px;
+}
+
+.login-box h2 {
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+/* Each input field's wrapper, gives spacing between fields */
+.form-group {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 14px;
+  color: #333;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+/* Full-width login button inside the form */
+.login-box .btn {
+  width: 100%;
+  margin-top: 10px;
+}
+
+/* Error message text shown on failed login */
+.error-message {
+  color: #d32f2f;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+/* Dashboard welcome message */
+.welcome-message {
+  font-size: 28px;
+  color: #2c3e50;
+}
